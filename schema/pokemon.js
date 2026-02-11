@@ -18,13 +18,13 @@ const pokemonSchema = new mongoose.Schema({
     },
     base: {
         HP: { type: Number, required: true },
-        attack : { type: Number, required: true },
-        defense : { type: Number, required: true },
-        specialAttack : { type: Number, required: true },
+        Attack : { type: Number, required: true },
+        Defense : { type: Number, required: true },
+        SpecialAttack : { type: Number, required: true },
         SpecialDefense : { type: Number, required: true },
-        speed : { type: Number, required: true },
+        Speed : { type: Number, required: true },
     },
-    Image: {
+    image: {
         type: String,
         required: true,
     },

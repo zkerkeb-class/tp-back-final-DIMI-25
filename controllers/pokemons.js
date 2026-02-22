@@ -77,7 +77,7 @@ export const getPokemons = async (req, res) => {
   }
 };
 
-/** GET /pokemonss - Recherche (search, type) - garde l’URL pour le front */
+
 export const getSearch = async (req, res) => {
   try {
     const searchTerm = req.query.search;
